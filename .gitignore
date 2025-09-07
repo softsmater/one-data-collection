@@ -1,0 +1,41 @@
+# 编译生成的二进制文件
+music-api
+
+# 环境变量文件
+.env
+
+# IDE/编辑器配置
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# 临时文件和缓存
+tmp/
+cache/
+logs/
+
+# Go相关
+vendor/
+*.mod
+*.sum
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Docker相关
+.docker/
+container-logs/
+
+# 其他
+.DS_Store
+Thumbs.db
+
+# 编译输出目录
+bin/
+obj/

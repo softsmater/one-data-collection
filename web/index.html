@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Info Search</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Music Info Search</h1>
+        </header>
+        <main>
+            <div class="search-panel">
+                <h2>Search Music</h2>
+                <form id="search-form">
+                    <div class="form-group">
+                        <label for="songName">Song Name:</label>
+                        <input type="text" id="songName" name="songName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="artist">Artist Name (Optional):</label>
+                        <input type="text" id="artist" name="artist">
+                    </div>
+                    <button type="submit">Search</button>
+                </form>
+                <div class="history">
+                    <h3>Search History</h3>
+                    <ul id="search-history"></ul>
+                </div>
+            </div>
+            <div class="results-panel">
+                <div class="results-header">
+                    <h2>Search Results</h2>
+                    <button id="clear-results">Clear Results</button>
+                </div>
+                <div id="results" class="masonry-grid"></div>
+            </div>
+        </main>
+        <footer>
+            <p>© 2025 Music Info API Service</p>
+        </footer>
+    </div>
+    <script src="js/app.js"></script>
+</body>
+</html>

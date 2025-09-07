@@ -1,0 +1,13 @@
+.git
+.gitignore
+node_modules
+vendor
+.env
+.env.local
+*.log
+build
+coverage
+tmp
+*.test
+*.tmp
+.DS_Store
